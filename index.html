@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday 🎂</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <div id="startOverlay" class="overlay">
+    <div class="overlay-card">
+      <h1>For Tanu 🎀</h1>
+      <p>I made a little birthday webcard for you. Ready to open your gift?</p>
+      <button id="startBtn">Open your gift 🎁</button>
+    </div>
+  </div>
+
+  <div class="birthday-app">
+ 
+    <div class="bg-decor">
+      <div class="banner banner-left"></div>
+      <div class="banner banner-right"></div>
+
+      <span class="bg-balloon b1"></span>
+      <span class="bg-balloon b2"></span>
+      <span class="bg-balloon b3"></span>
+
+      <span class="bg-star s1">✦</span>
+      <span class="bg-star s2">★</span>
+      <span class="bg-star s3">✧</span>
+    </div>
+
+    <section class="frame frame-1 active">
+      <div class="frame-inner intro-frame">
+        <div class="intro-left">
+          <p class="frame-label">Today is your day</p>
+          <h1 class="hero-title">
+            Happy <span>Birthday</span><br />
+            <span class="name-pill">tanuu! 🎉</span>
+          </h1>
+          <p class="hero-sub">
+            Up to today it’s your birthday, so I wanted to do something special…
+          </p>
+          <div class="typing-box typing-box-hero">
+            <p id="typingText" class="typing-text"></p>
+          </div>
+        </div>
+
+        <div class="intro-right">
+        
+          <div class="avatar-circle">
+
+            <img src="./her7.jpeg" alt="Tanu" />
+          </div>
+          <div class="avatar-label">Dear Tanu 💕</div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="frame frame-2">
+      <div class="frame-inner">
+        <p class="frame-label"> · Celebration mode</p>
+        <h2 class="frame-title">The balloons are here just for you 🎈</h2>
+        <p class="frame-subtitle">
+          Look how happy they are floating around, just like my wishes for you.
+        </p>
+        <div id="balloonArea" class="balloon-area"></div>
+      </div>
+    </section>
+
+
+    <section class="frame frame-3">
+      <div class="frame-inner photos-frame">
+        <p class="frame-label"> · Our moments</p>
+        <div class="photos-bg">
+          <img src="./her5.png" alt="Memory 1" />
+          <img src="./her4.jpeg" alt="Memory 2" />
+          <img src="./her5.png" alt="Memory 3" />
+        </div>
+        <div class="photos-overlay">
+          <h2 class="frame-title">My favourite pictures of you 💗</h2>
+          <p class="frame-subtitle">
+            Every day with you feels lighter, softer, and a little bit sparkly.
+          </p>
+          <div class="tiny-candle">
+            <div class="tiny-flame"></div>
+            <div class="tiny-body"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="frame frame-4">
+      <div class="frame-inner text-center">
+        <p class="frame-label">· Dessert time</p>
+        <h2 class="time-for-cake">It’s time for cake 🎂</h2>
+        <p class="frame-subtitle">
+          Close your eyes, make a wish in your heart… the cake is dropping in.
+        </p>
+      </div>
+    </section>
+
+    <section class="frame frame-5">
+      <div class="frame-inner">
+        <p class="frame-label"> · Make a wish</p>
+
+        <div class="cake-scene">
+          <div class="cake">
+            <div class="cake-layer bottom"></div>
+            <div class="cake-layer middle"></div>
+            <div class="cake-layer top">
+              <div class="sprinkles s1"></div>
+              <div class="sprinkles s2"></div>
+              <div class="sprinkles s3"></div>
+              <div class="drip d1"></div>
+              <div class="drip d2"></div>
+            </div>
+
+            <div class="candle-wrapper">
+              <div class="candle">
+                <div id="flame" class="flame"></div>
+                <div class="candle-body">
+                  <div class="candle-stripe"></div>
+                  <div class="candle-stripe"></div>
+                  <div class="candle-stripe"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cake-plate"></div>
+            <div class="cake-shadow"></div>
+          </div>
+
+          <div class="side-message">
+            <p class="side-title">Make a wish ✨</p>
+            <p class="side-sub">
+              When you’re ready, click the button to blow out the candle and
+              lock your wish into the universe.
+            </p>
+          </div>
+        </div>
+
+        <button id="blowBtn" class="blow-btn" disabled>
+          Blow the candle 🎂
+        </button>
+
+        <p id="finalWish" class="final-wish" style="opacity:0;">
+          Dear Tanu, thank you for being you.  
+          I hope this year feels calm, happy, and full of little surprises that
+          make you smile for no reason. 💗  
+          — Nidhi
+        </p>
+
+        <div id="confettiLayer" class="confetti-layer"></div>
+      </div>
+    </section>
+  </div>
+
+
+  <audio id="bgMusic" src="birthday.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
